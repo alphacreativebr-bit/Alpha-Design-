@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alpha Design — Identidade Visual, Logos e Branding</title>
+<meta name="description" content="Alpha Design cria identidades visuais, logomarcas e artes para redes sociais que fazem sua empresa parecer maior, mais séria e mais lucrativa. Solicite um orçamento pelo WhatsApp.">
+<meta name="keywords" content="design gráfico, criação de logo, identidade visual, branding, social media, cartão de visita, Alpha Design">
+<meta name="author" content="Alpha Design">
+<meta property="og:title" content="Alpha Design — Transformamos ideias em marcas que se destacam">
+<meta property="og:description" content="Identidades visuais, logos e artes para empresas que desejam crescer.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Work+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --black:#0D0D0D;
+    --black-2:#161613;
+    --black-3:#1e1d18;
+    --gold:#D4AF37;
+    --gold-light:#f0cf5f;
+    --gold-dark:#8a712a;
+    --white:#F7F5F0;
+    --white-dim:#c9c6bb;
+    --line: rgba(212,175,55,0.18);
+    --ease:cubic-bezier(.22,.9,.32,1);
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--black);
+    color:var(--white);
+    font-family:'Work Sans', sans-serif;
+    font-weight:300;
+    line-height:1.65;
+    overflow-x:hidden;
+  }
+  h1,h2,h3,.display{
+    font-family:'Poppins', sans-serif;
+    font-weight:700;
+    letter-spacing:0.01em;
+    color:var(--white);
+  }
+  .eyebrow{
+    font-family:'JetBrains Mono', monospace;
+    font-size:0.72rem;
+    letter-spacing:0.28em;
+    text-transform:uppercase;
+    color:var(--gold);
+  }
+  a{color:inherit; text-decoration:none;}
+  img,svg{display:block; max-width:100%;}
+  ul{list-style:none;}
+  .wrap{
+    max-width:1180px;
+    margin:0 auto;
+    padding:0 32px;
+  }
+  section{position:relative; z-index:1; padding:120px 0;}
+  .section-head{max-width:640px; margin-bottom:60px;}
+  .section-head h2{font-size:clamp(1.9rem, 3.6vw, 2.7rem); margin-top:14px;}
+  .section-head p{color:var(--white-dim); margin-top:16px; font-size:1rem;}
+  .divider{height:1px; background:linear-gradient(90deg, transparent, var(--gold-dark), transparent); max-width:1180px; margin:0 auto;}
+
+  body::before{
+    content:"";
+    position:fixed; inset:0; z-index:0; pointer-events:none;
+    background-image:
+      linear-gradient(180deg, rgba(212,175,55,0.05), transparent 40%),
+      repeating-linear-gradient(115deg, rgba(212,175,55,0.02) 0px, rgba(212,175,55,0.02) 1px, transparent 1px, transparent 90px);
+  }
+
+  .reveal{opacity:0; transform:translateY(28px); transition:opacity .9s var(--ease), transform .9s var(--ease);}
+  .reveal.in{opacity:1; transform:translateY(0);}
+  .reveal-stagger > *{opacity:0; transform:translateY(24px); transition:opacity .7s var(--ease), transform .7s var(--ease);}
+  .reveal-stagger.in > *{opacity:1; transform:translateY(0);}
+  .reveal-stagger.in > *:nth-child(1){transition-delay:.05s;}
+  .reveal-stagger.in > *:nth-child(2){transition-delay:.12s;}
+  .reveal-stagger.in > *:nth-child(3){transition-delay:.19s;}
+  .reveal-stagger.in > *:nth-child(4){transition-delay:.26s;}
+  .reveal-stagger.in > *:nth-child(5){transition-delay:.33s;}
+  .reveal-stagger.in > *:nth-child(6){transition-delay:.4s;}
+  .reveal-stagger.in > *:nth-child(7){transition-delay:.47s;}
+  .reveal-stagger.in > *:nth-child(8){transition-delay:.54s;}
+
+  header{
+    position:sticky; top:0; z-index:100;
+    background:rgba(13,13,13,0.82);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+    transition:box-shadow .3s ease;
+  }
+  nav.wrap{display:flex; align-items:center; justify-content:space-between; height:78px;}
+  .logo{display:flex; align-items:center; gap:12px;}
+  .logo svg{width:32px; height:32px;}
+  .logo-text{font-family:'Poppins', sans-serif; font-weight:700; font-size:1.02rem; letter-spacing:0.14em;}
+  .logo-text span{color:var(--gold);}
+  .nav-links{display:flex; gap:36px; font-size:0.87rem;}
+  .nav-links a{color:var(--white-dim); transition:color .2s ease; position:relative; padding:4px 0;}
+  .nav-links a::after{
+    content:""; position:absolute; left:0; bottom:0; width:0; height:1px; background:var(--gold);
+    transition:width .25s ease;
+  }
+  .nav-links a:hover, .nav-links a:focus-visible{color:var(--gold-light);}
+  .nav-links a:hover::after{width:100%;}
+  .nav-right{display:flex; align-items:center; gap:18px;}
+  .nav-cta{
+    display:flex; align-items:center; gap:8px;
+    background:var(--gold); color:var(--black); font-weight:600; font-size:0.85rem;
+    padding:11px 22px; border-radius:2px; transition:background .2s ease, transform .2s ease;
+  }
+  .nav-cta:hover, .nav-cta:focus-visible{background:var(--gold-light); transform:translateY(-1px);}
+  .burger{
+    display:none; flex-direction:column; gap:5px; background:none; border:none; cursor:pointer; padding:6px;
+  }
+  .burger span{width:24px; height:2px; background:var(--gold); transition:all .25s ease;}
+  .mobile-menu{
+    display:none; flex-direction:column; gap:0; background:var(--black-2); border-bottom:1px solid var(--line);
+    overflow:hidden; max-height:0; transition:max-height .35s var(--ease);
+  }
+  .mobile-menu.open{max-height:400px;}
+  .mobile-menu a{padding:18px 32px; border-top:1px solid var(--line); color:var(--white-dim); font-size:0.95rem;}
+  .mobile-menu a:hover{color:var(--gold-light);}
+
+  @media (max-width:860px){
+    .nav-links{display:none;}
+    .burger{display:flex;}
+    .mobile-menu{display:flex;}
+  }
+
+  .btn{
+    display:inline-flex; align-items:center; gap:10px;
+    padding:16px 30px;
+    font-family:'Poppins', sans-serif; font-weight:600; font-size:0.92rem; letter-spacing:0.02em;
+    border-radius:2px; transition:all .25s var(--ease); border:1px solid transparent;
+    cursor:pointer;
+  }
+  .btn-primary{background:var(--gold); color:var(--black);}
+  .btn-primary:hover, .btn-primary:focus-visible{background:var(--gold-light); transform:translateY(-2px); box-shadow:0 10px 30px -10px rgba(212,175,55,0.5);}
+  .btn-ghost{border-color:var(--gold-dark); color:var(--white);}
+  .btn-ghost:hover, .btn-ghost:focus-visible{border-color:var(--gold); color:var(--gold-light); transform:translateY(-2px);}
+  .btn-row{display:flex; gap:16px; flex-wrap:wrap;}
+  .btn-lg{padding:20px 44px; font-size:1rem;}
+
+  .hero{min-height:92vh; display:flex; align-items:center; padding:60px 0 40px;}
+  .hero-grid{display:grid; grid-template-columns:1.15fr 0.85fr; align-items:center; gap:40px;}
+  .hero h1{font-size:clamp(2.5rem, 5.2vw, 4.2rem); line-height:1.06; margin:18px 0 26px;}
+  .hero h1 .accent{color:var(--gold);}
+  .hero p.lede{font-size:1.08rem; color:var(--white-dim); max-width:480px; margin-bottom:34px; font-weight:300;}
+
+  .wolf-stage{position:relative; display:flex; align-items:center; justify-content:center;}
+  .wolf-stage svg{width:100%; max-width:400px;}
+  .wolf-line{
+    fill:none; stroke:var(--gold); stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round;
+    stroke-dasharray:2400; stroke-dashoffset:2400; animation:draw 2.6s ease forwards .3s;
+  }
+  .wolf-fill{fill:var(--gold); opacity:0; animation:fadein 1.2s ease forwards 2.1s;}
+  @keyframes draw{ to{ stroke-dashoffset:0; } }
+  @keyframes fadein{ to{ opacity:0.13; } }
+
+  @media (max-width:900px){
+    .hero-grid{grid-template-columns:1fr; text-align:left;}
+    .wolf-stage{order:-1; margin-bottom:6px;}
+    .wolf-stage svg{max-width:200px;}
+  }
+
+  .sobre-grid{display:grid; grid-template-columns:0.9fr 1.1fr; gap:60px; align-items:center;}
+  .sobre-text p{color:var(--white-dim); font-size:1.05rem; margin-bottom:20px;}
+  .sobre-mark{
+    position:relative; aspect-ratio:1/1; max-width:340px;
+    display:flex; align-items:center; justify-content:center;
+    border:1px solid var(--line);
+  }
+  .sobre-mark::before{
+    content:""; position:absolute; inset:18px; border:1px solid var(--gold-dark);
+  }
+  .sobre-mark svg{width:38%;}
+  .sobre-stats{display:flex; gap:40px; margin-top:36px;}
+  .sobre-stats div{border-top:2px solid var(--gold-dark); padding-top:14px;}
+  .sobre-stats .stat-num{font-family:'Poppins',sans-serif; font-weight:700; font-size:1.8rem; color:var(--gold);}
+  .sobre-stats .stat-label{font-size:0.82rem; color:var(--white-dim); margin-top:4px;}
+  @media (max-width:860px){
+    .sobre-grid{grid-template-columns:1fr;}
+    .sobre-mark{order:-1; margin:0 auto;}
+  }
+
+  .services{display:grid; grid-template-columns:repeat(4, 1fr); gap:1px; background:var(--line); border:1px solid var(--line);}
+  .service-card{
+    background:var(--black); padding:38px 30px; transition:background .3s ease, transform .3s ease;
+  }
+  .service-card:hover{background:var(--black-2); transform:translateY(-4px);}
+  .service-icon{margin-bottom:24px; transition:transform .3s ease;}
+  .service-card:hover .service-icon{transform:scale(1.08) rotate(-3deg);}
+  .service-card h3{font-size:1.05rem; margin-bottom:10px;}
+  .service-card p{color:var(--white-dim); font-size:0.88rem;}
+  @media (max-width:960px){ .services{grid-template-columns:repeat(2, 1fr);} }
+  @media (max-width:520px){ .services{grid-template-columns:1fr;} }
+
+  .portfolio-grid{display:grid; grid-template-columns:repeat(3, 1fr); gap:22px;}
+  .portfolio-card{
+    position:relative; overflow:hidden;
+    aspect-ratio:4/5; background:var(--black-2); border:1px solid var(--line);
+    display:flex; flex-direction:column; align-items:center; justify-content:center; gap:14px;
+    color:var(--gold-dark); transition:border-color .3s ease, transform .3s ease; padding:20px; text-align:center;
+  }
+  .portfolio-card:hover{border-color:var(--gold); transform:translateY(-6px);}
+  .portfolio-card span{font-family:'JetBrains Mono', monospace; font-size:0.7rem; letter-spacing:0.15em; color:var(--white-dim);}
+  .portfolio-card::before{
+    content:""; position:absolute; inset:0;
+    background:linear-gradient(180deg, transparent 40%, rgba(212,175,55,0.12));
+    opacity:0; transition:opacity .35s ease;
+  }
+  .portfolio-card:hover::before{opacity:1;}
+  .portfolio-card .view-more{
+    position:absolute; bottom:-40px; left:50%; transform:translateX(-50%);
+    display:flex; align-items:center; gap:8px;
+    font-family:'JetBrains Mono', monospace; font-size:0.68rem; letter-spacing:0.12em;
+    color:var(--gold-light); opacity:0; transition:opacity .35s ease, bottom .35s ease;
+  }
+  .portfolio-card:hover .view-more{opacity:1; bottom:20px;}
+
+  /* ---------- STATS / CONTADORES ---------- */
+  .stats-bar{
+    display:grid; grid-template-columns:repeat(3, 1fr); gap:1px;
+    background:var(--line); border:1px solid var(--line);
+  }
+  .stat-block{
+    background:var(--black); padding:44px 30px; text-align:center;
+  }
+  .stat-block .stat-count{
+    font-family:'Poppins', sans-serif; font-weight:800; font-size:2.6rem; color:var(--gold);
+    line-height:1;
+  }
+  .stat-block .stat-label{
+    margin-top:12px; font-size:0.85rem; color:var(--white-dim);
+    letter-spacing:0.02em;
+  }
+  .stat-block .stat-note{
+    margin-top:8px; font-family:'JetBrains Mono', monospace; font-size:0.66rem;
+    color:var(--gold-dark); letter-spacing:0.08em; text-transform:uppercase;
+  }
+  @media (max-width:700px){ .stats-bar{grid-template-columns:1fr;} }
+
+  .dif-header-icon{
+    width:52px; height:52px; margin-bottom:20px; border-radius:50%;
+    border:1px solid var(--gold); display:flex; align-items:center; justify-content:center;
+  }
+
+  .testi-pending{
+    display:flex; align-items:center; gap:8px;
+    font-family:'JetBrains Mono', monospace; font-size:0.7rem; letter-spacing:0.1em;
+    color:var(--gold-dark); text-transform:uppercase; margin-top:-4px;
+  }
+  @media (max-width:860px){ .portfolio-grid{grid-template-columns:1fr 1fr;} }
+  @media (max-width:520px){ .portfolio-grid{grid-template-columns:1fr;} }
+
+  .dif-grid{display:grid; grid-template-columns:repeat(5, 1fr); gap:28px;}
+  .dif-card{
+    border:1px solid var(--line); padding:34px 22px; text-align:center;
+    transition:border-color .3s ease, transform .3s ease;
+  }
+  .dif-card:hover{border-color:var(--gold); transform:translateY(-4px);}
+  .dif-check{
+    width:44px; height:44px; margin:0 auto 18px; border-radius:50%;
+    border:1px solid var(--gold); display:flex; align-items:center; justify-content:center;
+  }
+  .dif-card p{font-size:0.9rem; color:var(--white-dim);}
+  @media (max-width:960px){ .dif-grid{grid-template-columns:repeat(2, 1fr);} }
+  @media (max-width:520px){ .dif-grid{grid-template-columns:1fr;} }
+
+  .testi-grid{display:grid; grid-template-columns:repeat(3, 1fr); gap:26px;}
+  .testi-card{
+    background:var(--black-2); border:1px solid var(--line); padding:36px 30px;
+    display:flex; flex-direction:column; gap:20px; transition:transform .3s ease, border-color .3s ease;
+  }
+  .testi-card:hover{transform:translateY(-4px); border-color:var(--gold-dark);}
+  .stars{display:flex; gap:4px;}
+  .testi-quote{color:var(--white-dim); font-size:0.95rem; font-style:italic; flex-grow:1;}
+  .testi-person{display:flex; align-items:center; gap:14px;}
+  .testi-avatar{
+    width:44px; height:44px; border-radius:50%; background:var(--black-3);
+    border:1px solid var(--gold-dark); display:flex; align-items:center; justify-content:center;
+    font-family:'Poppins',sans-serif; font-weight:700; color:var(--gold); font-size:0.95rem;
+  }
+  .testi-name{font-size:0.9rem; font-weight:500;}
+  .testi-role{font-size:0.78rem; color:var(--white-dim);}
+  @media (max-width:960px){ .testi-grid{grid-template-columns:1fr;} }
+
+  .cta{
+    background:var(--black-2); border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+    text-align:center; padding:130px 0; position:relative; overflow:hidden;
+  }
+  .cta::before{
+    content:""; position:absolute; width:600px; height:600px; border-radius:50%;
+    background:radial-gradient(circle, rgba(212,175,55,0.10), transparent 70%);
+    top:50%; left:50%; transform:translate(-50%,-50%); pointer-events:none;
+  }
+  .cta h2{font-size:clamp(2rem, 4.6vw, 3.3rem); max-width:760px; margin:16px auto 22px; position:relative;}
+  .cta p{color:var(--white-dim); font-size:1.05rem; max-width:520px; margin:0 auto 38px; position:relative;}
+  .cta .phone{font-family:'JetBrains Mono', monospace; color:var(--white-dim); font-size:0.95rem; margin-top:26px; letter-spacing:0.04em; position:relative;}
+
+  footer{padding:60px 0 40px;}
+  .footer-top{
+    display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:40px;
+    padding-bottom:44px; border-bottom:1px solid var(--line);
+  }
+  .footer-brand p{color:var(--white-dim); font-size:0.9rem; max-width:280px; margin-top:14px;}
+  .footer-links{display:flex; gap:60px; flex-wrap:wrap;}
+  .footer-col h4{font-family:'JetBrains Mono', monospace; font-size:0.72rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--gold); margin-bottom:16px;}
+  .footer-col a{display:block; color:var(--white-dim); font-size:0.88rem; margin-bottom:10px; transition:color .2s ease;}
+  .footer-col a:hover{color:var(--gold-light);}
+  .social-row{display:flex; gap:14px; margin-top:16px;}
+  .social-icon{
+    width:38px; height:38px; border:1px solid var(--gold-dark); border-radius:50%;
+    display:flex; align-items:center; justify-content:center; transition:border-color .2s ease, transform .2s ease;
+  }
+  .social-icon:hover{border-color:var(--gold); transform:translateY(-3px);}
+  .footer-bottom{
+    display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:14px;
+    padding-top:28px; color:var(--white-dim); font-size:0.8rem;
+  }
+  @media (max-width:600px){
+    .footer-links{gap:36px;}
+  }
+
+  .wa-float{
+    position:fixed; bottom:26px; right:26px; z-index:90;
+    width:58px; height:58px; border-radius:50%; background:var(--gold);
+    display:flex; align-items:center; justify-content:center;
+    box-shadow:0 10px 30px -8px rgba(212,175,55,0.6);
+    transition:transform .25s ease;
+  }
+  .wa-float:hover{transform:scale(1.08);}
+
+  a:focus-visible, button:focus-visible{outline:2px solid var(--gold-light); outline-offset:3px;}
+
+  @media (prefers-reduced-motion: reduce){
+    .wolf-line, .wolf-fill{animation:none; stroke-dashoffset:0; opacity:0.13;}
+    .reveal, .reveal-stagger > *{opacity:1; transform:none; transition:none;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="wrap">
+    <a href="#top" class="logo">
+      <svg viewBox="0 0 100 100" aria-hidden="true">
+        <path d="M50 12 L38 40 L26 20 L14 44 C14 62 30 76 50 76 C70 76 86 62 86 44 L74 20 L62 40 Z" fill="none" stroke="#D4AF37" stroke-width="4"/>
+      </svg>
+      <span class="logo-text">ALPHA <span>DESIGN</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="#sobre">Sobre</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#diferenciais">Diferenciais</a>
+    </div>
+    <div class="nav-right">
+      <a class="nav-cta" href="https://wa.me/5586999504022?text=Oi%2C%20vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento" target="_blank" rel="noopener">WhatsApp</a>
+      <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#sobre">Sobre</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#diferenciais">Diferenciais</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="reveal in">
+        <p class="eyebrow">Design gráfico · Identidade visual · Branding</p>
+        <h1>Transformamos ideias em <span class="accent">marcas que se destacam.</span></h1>
+        <p class="lede">Criamos identidades visuais profissionais, logos e artes para empresas que desejam crescer.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#contato">Solicitar orçamento →</a>
+          <a class="btn btn-ghost" href="https://wa.me/5586999504022?text=Oi%2C%20vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento" target="_blank" rel="noopener">Falar no WhatsApp</a>
+        </div>
+      </div>
+      <div class="wolf-stage">
+        <svg viewBox="0 0 400 460" aria-hidden="true">
+          <path class="wolf-line" d="
+            M160 175 L120 60 Q140 40 165 95 Q185 55 205 35 Q225 55 245 95 Q265 40 285 60
+            L245 175 Q290 185 305 215 Q330 220 340 235 Q320 240 320 250 Q345 255 340 275
+            L280 260 Q265 275 240 275 Q235 300 210 305 Q195 335 190 365 Q180 335 175 305
+            Q150 300 145 275 Q125 280 110 260 Q140 220 160 175 Z"/>
+          <path class="wolf-fill" d="
+            M160 175 L120 60 Q140 40 165 95 Q185 55 205 35 Q225 55 245 95 Q265 40 285 60
+            L245 175 Q290 185 305 215 Q330 220 340 235 Q320 240 320 250 Q345 255 340 275
+            L280 260 Q265 275 240 275 Q235 300 210 305 Q195 335 190 365 Q180 335 175 305
+            Q150 300 145 275 Q125 280 110 260 Q140 220 160 175 Z"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section id="sobre">
+    <div class="wrap sobre-grid">
+      <div class="sobre-mark reveal">
+        <svg viewBox="0 0 100 100" aria-hidden="true">
+          <path d="M50 12 L38 40 L26 20 L14 44 C14 62 30 76 50 76 C70 76 86 62 86 44 L74 20 L62 40 Z" fill="none" stroke="#D4AF37" stroke-width="3"/>
+        </svg>
+      </div>
+      <div class="sobre-text reveal">
+        <p class="eyebrow">Quem somos</p>
+        <h2>Sobre a Alpha Design</h2>
+        <p>Na Alpha Design criamos identidades visuais modernas, estratégicas e profissionais. Nosso objetivo é desenvolver marcas que transmitam confiança, autoridade e credibilidade.</p>
+        <div class="sobre-stats">
+          <div>
+            <div class="stat-num">100%</div>
+            <div class="stat-label">Projetos exclusivos</div>
+          </div>
+          <div>
+            <div class="stat-num">48h</div>
+            <div class="stat-label">Primeira proposta</div>
+          </div>
+          <div>
+            <div class="stat-num">HD</div>
+            <div class="stat-label">Arquivos em alta qualidade</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section id="servicos">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">O que fazemos</p>
+        <h2>Serviços</h2>
+        <p>Cada entrega sai fechada: arquivos organizados, formatos certos e pronta para usar.</p>
+      </div>
+      <div class="services reveal-stagger">
+        <div class="service-card">
+          <svg class="service-icon" width="32" height="32" viewBox="0 0 34 34" fill="none" stroke="#D4AF37" stroke-width="1.6"><circle cx="17" cy="17" r="13"/><path d="M17 4 L17 30 M4 17 L30 17"/></svg>
+          <h3>Criação de Logo</h3>
+          <p>Logotipo desenvolvido do zero, com variações e versões para fundo claro e escuro.</p>
+        </div>
+        <div class="service-card">
+          <svg class="service-icon" width="32" height="32" viewBox="0 0 34 34" fill="none" stroke="#D4AF37" stroke-width="1.6"><rect x="5" y="5" width="10" height="10"/><rect x="19" y="5" width="10" height="10"/><rect x="5" y="19" width="10" height="10"/><rect x="19" y="19" width="10" height="10"/></svg>
+          <h3>Identidade Visual</h3>
+          <p>Paleta de cores, tipografia e aplicações para sua marca ficar igual em qualquer lugar.</p>
+        </div>
+        <div class="service-card">
+          <svg class="service-icon" width="32" height="32" viewBox="0 0 34 34" fill="none" stroke="#D4AF37" stroke-width="1.6"><path d="M17 4 L4 11 L17 18 L30 11 Z"/><path d="M4 20 L17 27 L30 20"/></svg>
+          <h3>Branding</h3>
+          <p>Estratégia de marca completa, do posicionamento à aplicação visual no dia a dia.</p>
+        </div>
+        <div class="service-card">
+          <svg class="service-icon" width="32" height="32" viewBox="0 0 34 34" fill="none" stroke="#D4AF37" stroke-width="1.6"><rect x="7" y="4" width="20" height="26" rx="2"/><circle cx="17" cy="24" r="1.4" fill="#D4AF37"/></svg>
+          <h3>Social Media</h3>
+          <p>Artes para feed, stories e destaques com padrão visual consistente.</p>
+        </div>
+        <div class="service-card">
+          <svg class="service-icon" width="32" height="32" viewBox="0 0 34 34" fill="none" stroke="#D4AF37" stroke-width="1.6"><rect x="3" y="10" width="28" height="14" rx="1"/><path d="M3 15 L31 15"/></svg>
+          <h3>Banners</h3>
+          <p>Banners para loja física, eventos e campanhas digitais.</p>
+        </div>
+        <div class="service-card">
+          <svg class="service-icon" width="32" height="32" viewBox="0 0 34 34" fill="none" stroke="#D4AF37" stroke-width="1.6"><rect x="4" y="9" width="26" height="16" rx="2"/><path d="M4 15 L30 15"/></svg>
+          <h3>Cartões de Visita</h3>
+          <p>Layout impresso, pronto para gráfica, sem retrabalho.</p>
+        </div>
+        <div class="service-card">
+          <svg class="service-icon" width="32" height="32" viewBox="0 0 34 34" fill="none" stroke="#D4AF37" stroke-width="1.6"><rect x="9" y="4" width="16" height="26" rx="3"/><circle cx="17" cy="24" r="1.2" fill="#D4AF37"/></svg>
+          <h3>Artes para Instagram</h3>
+          <p>Sequência de posts, carrosséis e capas de destaque alinhadas à marca.</p>
+        </div>
+        <div class="service-card">
+          <svg class="service-icon" width="32" height="32" viewBox="0 0 34 34" fill="none" stroke="#D4AF37" stroke-width="1.6"><path d="M8 26 L8 14 L17 8 L26 14 L26 26"/><path d="M14 26 L14 18 L20 18 L20 26"/></svg>
+          <h3>Materiais para Empresas</h3>
+          <p>Apresentações, papelaria e demais peças institucionais.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- CONTADORES: atualize os valores em data-target conforme fechar projetos e clientes reais -->
+  <section id="numeros" style="padding:0;">
+    <div class="wrap" style="padding:0;">
+      <div class="stats-bar reveal">
+        <div class="stat-block">
+          <div class="stat-count" data-target="0">0</div>
+          <div class="stat-label">Projetos concluídos</div>
+          <div class="stat-note">Atualize conforme entregar</div>
+        </div>
+        <div class="stat-block">
+          <div class="stat-count" data-target="0">0</div>
+          <div class="stat-label">Clientes atendidos</div>
+          <div class="stat-note">Atualize conforme fechar</div>
+        </div>
+        <div class="stat-block">
+          <div class="stat-count" data-target="24">0</div>
+          <div class="stat-label">Horas até a 1ª proposta</div>
+          <div class="stat-note">Compromisso de atendimento</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section id="diferenciais">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Por que a Alpha</p>
+        <h2>Por que escolher a Alpha Design?</h2>
+      </div>
+      <div class="dif-grid reveal-stagger">
+        <div class="dif-card">
+          <div class="dif-check"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#D4AF37" stroke-width="2"><path d="M3 9 L7 13 L15 4"/></svg></div>
+          <p>Atendimento rápido</p>
+        </div>
+        <div class="dif-card">
+          <div class="dif-check"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#D4AF37" stroke-width="2"><path d="M3 9 L7 13 L15 4"/></svg></div>
+          <p>Design exclusivo</p>
+        </div>
+        <div class="dif-card">
+          <div class="dif-check"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#D4AF37" stroke-width="2"><path d="M3 9 L7 13 L15 4"/></svg></div>
+          <p>Arquivos em alta qualidade</p>
+        </div>
+        <div class="dif-card">
+          <div class="dif-check"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#D4AF37" stroke-width="2"><path d="M3 9 L7 13 L15 4"/></svg></div>
+          <p>Suporte após entrega</p>
+        </div>
+        <div class="dif-card">
+          <div class="dif-check"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#D4AF37" stroke-width="2"><path d="M3 9 L7 13 L15 4"/></svg></div>
+          <p>Entrega profissional</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+</main>
+
+<section class="cta" id="contato">
+  <div class="wrap">
+    <p class="eyebrow reveal">Vamos conversar</p>
+    <h2 class="reveal">Vamos criar uma marca profissional?</h2>
+    <p class="reveal">Entre em contato agora e solicite seu orçamento.</p>
+    <a class="btn btn-primary btn-lg reveal" href="https://wa.me/5586999504022?text=Oi%2C%20vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento" target="_blank" rel="noopener">Chamar no WhatsApp →</a>
+    <p class="phone reveal">+55 86 99950-4022</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="logo-text">ALPHA <span style="color:#D4AF37">DESIGN</span></span>
+        <p>Identidades visuais, logos e artes para empresas que desejam crescer.</p>
+        <div class="social-row">
+          <a class="social-icon" href="https://wa.me/5586999504022" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.6"><path d="M20 12a8 8 0 1 1-3.6-6.66M20 12l-1-4-4 1"/><path d="M4 20l1.4-3.8"/></svg>
+          </a>
+          <a class="social-icon" href="#" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+          </a>
+          <a class="social-icon" href="#" aria-label="Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.6"><path d="M15 4h-2a4 4 0 0 0-4 4v3H6v4h3v9h4v-9h3l1-4h-4V8a1 1 0 0 1 1-1h3Z"/></svg>
+          </a>
+          <a class="social-icon" href="#" aria-label="LinkedIn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 13v4"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Navegação</h4>
+          <a href="#sobre">Sobre</a>
+          <a href="#servicos">Serviços</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contato</h4>
+          <a href="https://wa.me/5586999504022" target="_blank" rel="noopener">+55 86 99950-4022</a>
+          <a href="#contato">Solicitar orçamento</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>Alpha Design</span>
+      <span>© 2026 Todos os direitos reservados.</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5586999504022?text=Oi%2C%20vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0D0D0D" stroke-width="1.8"><path d="M20 12a8 8 0 1 1-3.6-6.66M20 12l-1-4-4 1"/><path d="M4 20l1.4-3.8"/></svg>
+</a>
+
+<script>
+  const burger = document.getElementById('burger');
+  const mobileMenu = document.getElementById('mobileMenu');
+  burger.addEventListener('click', () => {
+    const open = mobileMenu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open);
+  });
+  mobileMenu.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => {
+      mobileMenu.classList.remove('open');
+      burger.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  const revealEls = document.querySelectorAll('.reveal, .reveal-stagger');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15, rootMargin: '0px 0px -60px 0px' });
+  revealEls.forEach(el => observer.observe(el));
+
+  const header = document.querySelector('header');
+  window.addEventListener('scroll', () => {
+    header.style.boxShadow = window.scrollY > 20 ? '0 8px 24px -12px rgba(0,0,0,0.6)' : 'none';
+  }, { passive: true });
+
+  // Contador animado — os valores vêm do atributo data-target de cada .stat-count
+  const counters = document.querySelectorAll('.stat-count');
+  const counterObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      const el = entry.target;
+      const target = parseInt(el.getAttribute('data-target'), 10) || 0;
+      const duration = 1200;
+      const start = performance.now();
+      function tick(now) {
+        const progress = Math.min((now - start) / duration, 1);
+        const eased = 1 - Math.pow(1 - progress, 3);
+        el.textContent = Math.round(eased * target);
+        if (progress < 1) requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
+      counterObserver.unobserve(el);
+    });
+  }, { threshold: 0.4 });
+  counters.forEach(el => counterObserver.observe(el));
+
+</script>
+
+</body>
+</html>
